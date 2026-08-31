@@ -233,11 +233,47 @@ body.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-5px) rotate
   z-index: 55;
 }
 
-.theme-toggle {
+.top-actions {
   position: fixed;
   top: 1rem;
   right: 1rem;
   z-index: 80;
+  display: flex;
+  align-items: center;
+  gap: .6rem;
+}
+
+.cv-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: .5rem;
+  height: 42px;
+  padding: 0 1.05rem;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: var(--card);
+  color: var(--text);
+  font-size: .82rem;
+  font-weight: 600;
+  text-decoration: none;
+  box-shadow: var(--shadow);
+  transition: background .25s ease, color .25s ease, border-color .25s ease, transform .25s ease;
+}
+.cv-btn svg {
+  width: 16px;
+  height: 16px;
+  fill: currentColor;
+  flex: none;
+}
+.cv-btn:hover,
+.cv-btn:focus-visible {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+.theme-toggle {
   width: 42px;
   height: 42px;
   border-radius: 50%;
@@ -248,6 +284,7 @@ body.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-5px) rotate
   display: grid;
   place-items: center;
   box-shadow: var(--shadow);
+  flex: none;
 }
 .theme-toggle svg {
   width: 18px;
@@ -872,6 +909,8 @@ html[data-theme='dark'] .icon-sun { display: none; }
   .btn { padding: .75rem 1.15rem; }
   .contact__form { padding: 1.35rem; }
   .project__body { padding: 1.25rem; }
+  .cv-btn { width: 42px; padding: 0; border-radius: 50%; justify-content: center; }
+  .cv-btn span { display: none; }
 }
 
 @media (hover: none) {
@@ -879,7 +918,7 @@ html[data-theme='dark'] .icon-sun { display: none; }
 }
 
 @media print {
-  .sidebar, .nav-toggle, .theme-toggle, .contact__form, .footer__top { display: none; }
+  .sidebar, .nav-toggle, .top-actions, .contact__form, .footer__top { display: none; }
   .main { margin-left: 0; }
   .reveal { opacity: 1; transform: none; }
 }

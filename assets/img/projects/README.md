@@ -8,7 +8,7 @@ Expected file names, matching the cards in index.html:
 - ut-umkm.jpg
 - politeknik-mitra-industri.jpg
 - github-projects.jpg
-- school-system.jpg
+- siamind.jpg
 
 Missing files fall back to a coloured label placeholder.
 To change a project link, edit the `href` on the matching `<a class="project">`
